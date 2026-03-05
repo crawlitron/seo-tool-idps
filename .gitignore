@@ -1,0 +1,26 @@
+# Environment
+.env
+
+# Tokens
+backend/tokens/*
+!backend/tokens/.gitkeep
+
+# Docker volumes
+pgdata/
+grafana_data/
+
+# SSL certs
+nginx/ssl/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+nginx/.htpasswd
